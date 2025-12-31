@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<title>Dazly Official Store</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+font-family:Arial;
+background:#f2f2f2;
+margin:0;
+}
+.container{
+max-width:420px;
+background:#fff;
+margin:auto;
+padding:15px;
+}
+img{
+width:100%;
+border-radius:8px;
+}
+h1{font-size:22px;}
+.price{color:green;font-size:20px;font-weight:bold;}
+.old{color:#999;text-decoration:line-through;font-size:14px;}
+button{
+width:100%;
+padding:12px;
+background:#ff6600;
+color:#fff;
+border:none;
+font-size:16px;
+border-radius:6px;
+}
+input,textarea{
+width:100%;
+padding:10px;
+margin:8px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+.footer{
+text-align:center;
+font-size:12px;
+color:#777;
+margin-top:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="https://via.placeholder.com/400x300">
+
+<h1>Rechargeable Electric Lighter</h1>
+
+<p class="price">৳420 <span class="old">৳550</span></p>
+
+<p>
+গ্যাস ছাড়াই আধুনিক Rechargeable Electric Lighter।
+রান্নাঘর ও দৈনন্দিন ব্যবহারের জন্য নিরাপদ ও টেকসই।
+</p>
+
+<ul>
+<li>USB Rechargeable</li>
+<li>দীর্ঘস্থায়ী ব্যাটারি</li>
+<li>Safe & Easy Use</li>
+<li>COD Available</li>
+</ul>
+
+<button onclick="document.getElementById('order').scrollIntoView();">
+অর্ডার করুন
+</button>
+
+<hr>
+
+<h2 id="order">অর্ডার ফর্ম</h2>
+
+<form action="https://docs.google.com/forms/d/e/FORM_ID/formResponse" method="POST">
+
+<input name="entry.111111" type="text" placeholder="আপনার নাম" required>
+
+<input name="entry.222222" type="tel" placeholder="মোবাইল নাম্বার" required>
+
+<textarea name="entry.333333" placeholder="সম্পূর্ণ ঠিকানা" required></textarea>
+
+<button type="submit">Confirm Order</button>
+
+</form>
+
+<div class="footer">
+100% Cash On Delivery | Trusted Online Store
+</div>
+
+</div>
+
+</body>
+</html>
